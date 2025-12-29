@@ -1,0 +1,33 @@
+<mvc:View controllerName="treeui.controller.TreeTable"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns:table="sap.ui.table"
+    xmlns="sap.m">
+    <Page id="page_tree" title="{i18n>title}">
+
+
+    <content>
+            <table:TreeTable
+                id="TreeTable"
+                rows="{path: '/ProductCategories', parameters: {arrayNames: ['SubCategories']}}"
+                selectionMode="Single"               
+                ariaLabelledBy="title">
+                <table:columns>
+                    <table:Column id="_IDGenColumn4" width="200px">
+                        <Label id="_IDGenLabel" text="Category Name" />
+                        <table:template>
+                            <Text id="_IDGenText6" text="{Name}" />
+                        </table:template>
+                    </table:Column>
+                    <table:Column id="_IDGenColumn5" width="100px">
+                        <Label id="_IDGenLabel1" text="Price" />
+                        <table:template>
+                            <Text id="_IDGenText7" text="{Price}" />
+                        </table:template>
+                    </table:Column>
+                </table:columns>
+            </table:TreeTable>
+        </content>
+
+
+    </Page>
+</mvc:View>

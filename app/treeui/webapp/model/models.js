@@ -1,0 +1,105 @@
+sap.ui.define([
+    "sap/ui/model/json/JSONModel",
+    "sap/ui/Device"
+],
+    function (JSONModel, Device) {
+        "use strict";
+
+        return {
+            /**
+             * Provides runtime information for the device the UI5 app is running on as a JSONModel.
+             * @returns {sap.ui.model.json.JSONModel} The device model.
+             */
+            createDeviceModel: function () {
+                var oModel = new JSONModel(Device);
+                oModel.setDefaultBindingMode("OneWay");
+                return oModel;
+            },
+
+            createdataModel: function () {
+
+
+
+                var oData = {
+                    orgHierarchy:
+                        [
+                            {
+                                "ID": "P1",
+                                "Title": "Desktop",
+                                "Description": "Standard desktop computer"
+                            },
+                            {
+                                "ID": "P2",
+                                "Title": "Main",
+                                "Description": "Central unit",
+                                "ParentID": "P1"
+                            },
+                            {
+                                "ID": "P3",
+                                "Title": "CPU",
+                                "Description": "CPU",
+                                "ParentID": "P2"
+                            },
+                            {
+                                "ID": "P4",
+                                "Title": "Graphics card",
+                                "Description": "Graphics card",
+                                "ParentID": "P2"
+                            },
+                            {
+                                "ID": "P5",
+                                "Title": "RAM",
+                                "Description": "Main memory",
+                                "ParentID": "P2"
+                            },
+                            {
+                                "ID": "P6",
+                                "Title": "Keyboard",
+                                "Description": "Keyboard",
+                                "ParentID": "P1"
+                            },
+                            {
+                                "ID": "P7",
+                                "Title": "Mouse",
+                                "Description": "Mouse",
+                                "ParentID": "P1"
+                            },
+                            {
+                                "ID": "P10",
+                                "Title": "Laptop",
+                                "Description": "Standard laptop"
+                            },
+                            {
+                                "ID": "P11",
+                                "Title": "CPU",
+                                "Description": "CPU",
+                                "ParentID": "P10"
+                            },
+                            {
+                                "ID": "P12",
+                                "Title": "Graphics card",
+                                "Description": "Graphics card",
+                                "ParentID": "P10"
+                            },
+                            {
+                                "ID": "P13",
+                                "Title": "RAM",
+                                "Description": "Main memory",
+                                "ParentID": "P10"
+                            },
+                            {
+                                "ID": "P14",
+                                "Title": "Screen",
+                                "Description": "Integrated screen",
+                                "ParentID": "P10"
+                            }
+                        ]
+
+
+                };
+                var oModel = new JSONModel(oData);
+                return oModel;
+            }
+        };
+
+    });

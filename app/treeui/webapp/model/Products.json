@@ -1,0 +1,38 @@
+{
+  "ProductCategories": [
+    {
+      "Name": "Electronics",
+      "Price": "...",
+      "SubCategories": [
+        {
+          "Name": "Phones",
+          "Price": "600 USD",
+          "SubCategories": [
+            {
+              "Name": "Smartphones",
+              "Price": "650 USD"
+            },
+            {
+              "Name": "Flip Phones",
+              "Price": "150 USD"
+            }
+          ]
+        },
+        {
+          "Name": "Laptops",
+          "Price": "900 USD"
+        }
+      ]
+    },
+    {
+      "Name": "Furniture",
+      "Price": "...",
+      "SubCategories": [
+        {
+          "Name": "Chairs",
+          "Price": "120 USD"
+        }
+      ]
+    }
+  ]
+}
